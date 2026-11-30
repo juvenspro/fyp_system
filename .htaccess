@@ -1,0 +1,10 @@
+Options -Indexes
+
+# Protect config files
+<FilesMatch "^(db|session|helpers)\.php$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# PHP error suppression in production (comment out for debugging)
+# php_flag display_errors Off
